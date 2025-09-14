@@ -1,73 +1,137 @@
-# Welcome to your Lovable project
+# Task Manager
 
-## Project info
+A comprehensive task management application built with Next.js, React, and Tailwind CSS. This application provides three main features: Timeline view, Task Sharing, and Reminders.
 
-**URL**: https://lovable.dev/projects/396c0d8c-54db-408f-9cb8-ce673bf35d3e
+## Features
 
-## How can I edit this code?
+### 🕒 Timeline Page
+- **Chronological Task View**: Visualize tasks in a timeline format with progress tracking
+- **Task Management**: Create, edit, and update task status (pending, in-progress, completed)
+- **Priority Levels**: Set task priorities (low, medium, high) with color coding
+- **Due Date Tracking**: Visual timeline with due dates and status indicators
+- **Interactive Timeline**: Click to mark tasks as completed or in-progress
 
-There are several ways of editing your application.
+### 🤝 Task Share Page
+- **Collaborative Tasks**: Share tasks with team members via email
+- **Real-time Comments**: Add comments and collaborate on shared tasks
+- **Team Management**: Invite team members and manage collaborators
+- **Status Updates**: Track progress across team members
+- **Task Ownership**: Clear ownership and collaboration structure
 
-**Use Lovable**
+### 🔔 Reminder Page
+- **Smart Notifications**: Real-time clock display and upcoming reminder alerts
+- **Priority-based Alerts**: Color-coded reminders based on priority levels
+- **Recurring Reminders**: Set daily, weekly, or monthly recurring reminders
+- **Overdue Tracking**: Visual indicators for overdue tasks
+- **Time Management**: Precise due dates and times with 12-hour format display
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/396c0d8c-54db-408f-9cb8-ce673bf35d3e) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
 
-**Use your preferred IDE**
+### Installation
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-Follow these steps:
+3. **Open your browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Available Scripts
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+task-manager/
+├── app/
+│   ├── globals.css          # Global styles and Tailwind imports
+│   ├── layout.tsx           # Root layout with navigation
+│   ├── page.tsx             # Home page with feature overview
+│   ├── timeline/
+│   │   └── page.tsx         # Timeline page component
+│   ├── task-share/
+│   │   └── page.tsx         # Task sharing page component
+│   └── reminder/
+│       └── page.tsx         # Reminders page component
+├── components/
+│   └── Navigation.tsx       # Navigation component
+├── package.json
+├── tailwind.config.js       # Tailwind CSS configuration
+├── tsconfig.json           # TypeScript configuration
+└── next.config.js          # Next.js configuration
 ```
 
-**Edit a file directly in GitHub**
+## Technology Stack
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- **Framework**: Next.js 14 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: React Icons (Font Awesome 6)
+- **Date Handling**: date-fns
+- **State Management**: React useState hooks
 
-**Use GitHub Codespaces**
+## Key Features Implementation
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### Timeline Page
+- Visual timeline with connecting lines between tasks
+- Status-based color coding (green for completed, blue for in-progress, gray for pending)
+- Interactive task creation and editing forms
+- Priority indicators with color-coded badges
 
-## What technologies are used for this project?
+### Task Share Page
+- Collaborative task management with email-based sharing
+- Real-time comment system
+- Team member invitation system
+- Status tracking across collaborators
 
-This project is built with:
+### Reminder Page
+- Live clock display with current time
+- Smart categorization (overdue, upcoming, completed)
+- Recurring reminder support
+- Priority-based visual indicators
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Customization
 
-## How can I deploy this project?
+### Styling
+The application uses Tailwind CSS with custom color schemes defined in `tailwind.config.js`. You can customize:
+- Primary colors (blue theme)
+- Secondary colors (gray theme)
+- Component styles in `globals.css`
 
-Simply open [Lovable](https://lovable.dev/projects/396c0d8c-54db-408f-9cb8-ce673bf35d3e) and click on Share -> Publish.
+### Adding New Features
+- Create new pages in the `app/` directory
+- Add navigation items in `components/Navigation.tsx`
+- Extend the existing data models for new functionality
 
-## Can I connect a custom domain to my Lovable project?
+## Browser Support
 
-Yes, you can!
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Contributing
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
